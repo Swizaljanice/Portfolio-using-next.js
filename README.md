@@ -45,4 +45,4 @@ This portfolio showcases my **skills, projects, and contact information**, with 
 
 ## Live link
 
-
+https://portfolio-gamma-murex-g3jx0mlm2j.vercel.app/
