@@ -16,19 +16,19 @@ This portfolio showcases my **skills, projects, and contact information**, with 
 
 ---
 
-## 🖼️ Screenshots
+## Screenshots
 
 ### Home Section
-![Home Section](c:\Users\Swizal\OneDrive\Pictures\Screenshots\Screenshot 2026-01-07 015746.png)
+![Home Section](screenshots/home.png)
 
 ### Tech Stack
-![Tech Stack](c:\Users\Swizal\OneDrive\Pictures\Screenshots\Screenshot 2026-01-07 015758.png)
+![Tech Stack](screenshots/techstack.png)
 
 ### Projects
-![Projects](c:\Users\Swizal\OneDrive\Pictures\Screenshots\Screenshot 2026-01-07 015811.png)
+![Projects](screenshots/project.png)
 
 ### Contact
-![Contact](c:\Users\Swizal\OneDrive\Pictures\Screenshots\Screenshot 2026-01-07 015820.png)
+![Contact](screenshots/contact.png)
 
 ---
 
